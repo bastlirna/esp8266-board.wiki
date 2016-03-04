@@ -2,7 +2,7 @@
 
 Popis co najdete na desce:
 
-![Demo-board](images\overview-diagram.png)
+![Demo-board](https://raw.githubusercontent.com/wiki/bastlirna/esp8266-board/images/overview-diagram.png)
 
 ## Vstupy ##
 
