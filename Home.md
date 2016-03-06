@@ -10,3 +10,4 @@ ESP Demoboard
 * [esptool.py](https://github.com/themadinventor/esptool)
 * [ESP8266 Arduino](https://github.com/esp8266/Arduino)
 * [frankenstein](https://github.com/nekromant/esp8266-frankenstein)
+* [nodemcu-build.com](http://nodemcu-build.com/) - Online generátor LUA FW
