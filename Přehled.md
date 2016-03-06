@@ -1,6 +1,4 @@
-# Přehled #
-
-Popis co najdete na desce:
+*Popis co najdete na desce:*
 
 ![Demo-board](https://raw.githubusercontent.com/wiki/bastlirna/esp8266-board/images/overview-diagram.png)
 
@@ -47,3 +45,37 @@ K dispozici je jeden magnetodynamický bručák, připojený na **GPIO 15**.
 | --- | --- | 
 | Beeper | GPIO 15 |
 
+## Jumpery
+
+### Volba napájení
+
+Jumper slouží k volbě zdroje napájení desky. Napájena může být buď z USB nebo z externího zdroje. 
+
+Ext. zdroje musí být 5 až 8 V, min. 500 mA.
+
+### Zdroj TX
+
+ESP má interně dva sériové porty. Hlavní se používá zejména pro programování. Na GPIO 2 je vyveden TX pin druhého sériového portu (Rx není k dispozici). Tento druhý Tx pin se používá v některých případech pro výpis debug. informací. Proto je možné tímto jumperem zvolit, **který Tx pin bude připojen k USB převodníku**.
+
+## Systémové komponenty
+
+### ESP-12E
+
+Na desce je osazen ESP8266 modul ESP-12E.
+
+### Boot a Reset tlačítka
+
+Reset a boot režim ESP jsou vyvedeny na tlačítka. Za normálních okolností dojde k resetu a správně volbě boot režimu při programování. Je zde ale možnost obojí provést ručně.
+
+### Tx/Rx LED
+
+Na Tx (D9) a Rx (D8) pinech USB převodníku jsou indikační LED.   
+
+### USB
+
+Konektor pro převodník USB <-> sériový port CH340G.
+
+### LED napájení
+
+Indikační LED, který svítí po celou dobu, kdy je deska pod napájením.
+   
